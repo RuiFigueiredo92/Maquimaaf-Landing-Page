@@ -2,6 +2,8 @@
   // Configuração da Cloudflare: mostra os ficheiros desta pasta como página.
   "name": "orcamento-maquimaaf",
   "compatibility_date": "2026-10-01",
+  // Mantém ligado o endereço gratuito que termina em workers.dev.
+  "workers_dev": true,
   "assets": {
     "directory": "."
   }
