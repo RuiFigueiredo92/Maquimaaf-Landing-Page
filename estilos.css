@@ -1,0 +1,28 @@
+@font-face{font-family:Figtree;font-weight:400;font-display:swap;src:url(fonts/figtree-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Figtree;font-weight:500;font-display:swap;src:url(fonts/figtree-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Figtree;font-weight:600;font-display:swap;src:url(fonts/figtree-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Gabarito;font-weight:600;font-display:swap;src:url(fonts/gabarito-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Gabarito;font-weight:700;font-display:swap;src:url(fonts/gabarito-latin-700-normal.woff2) format('woff2')}
+.carrossel{display:flex!important;overflow-x:auto;scrollbar-width:none}
+.carrossel::-webkit-scrollbar{display:none}
+.carrossel>div{flex:0 0 44%}
+@media (max-width:600px){
+.carrossel{gap:12px!important;margin-inline:-24px;padding-inline:24px}
+.topo-foto{height:240px!important;object-position:50% 25%!important}
+.topo-veu{background:linear-gradient(180deg,rgba(26,26,26,.1) 0,rgba(26,26,26,.3) 130px,#1A1A1A 239px)!important}
+.topo-caixa{padding-top:196px!important;padding-bottom:48px!important}
+.marcas{display:grid!important;grid-template-columns:repeat(3,1fr);gap:10px!important;width:100%}
+.marcas>img{box-sizing:border-box;width:100%!important;height:72px!important;padding:16px 12px;object-fit:contain;border:1px solid #E2E2E5;border-radius:12px}
+}
+*{min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff}
+a{color:#C4161C}a:hover{color:#8E0F14}
+input,select,textarea,button{font-family:inherit}
+[hidden]{display:none!important}
+fieldset{border:0;margin:0;padding:0}
+.tipo{background:#fff;color:#C4161C}.tipo[aria-pressed=true]{background:#C4161C;color:#fff}
+button:disabled{opacity:.6;cursor:default!important}
+:focus-visible{outline:3px solid #1A1A1A;outline-offset:2px;box-shadow:0 0 0 2px #fff}
+@media (max-width:600px){.tipo{font-size:14px!important;padding:6px 2px!important;white-space:nowrap}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

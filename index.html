@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<!-- Versão de teste: não aparecer no Google. Retirar esta linha quando a página for definitiva. -->
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maquimaaf: máquinas de costura e assistência técnica em Guimarães</title>
+<meta name="description" content="Venda de máquinas de costura, acessórios e linhas. Manutenção e reparação de máquinas industriais e domésticas em Brito, Guimarães.">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div style="font-family: Figtree, system-ui, sans-serif; font-size: 17px; line-height: 1.55; color: #1A1A1A; background: #ffffff">
+
+<header style="background: #ffffff; color: #1A1A1A">
+<div style="max-width: 1200px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between">
+<img src="logo-maquimaaf.png" alt="Maquimaaf: máquinas, acessórios e linhas" style="display: block; height: clamp(44px, 5vw, 60px); width: auto">
+<a href="tel:+351253572026" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 24px; background: #C4161C; color: #ffffff; font-weight: 600; text-decoration: none">Ligar 253 572 026</a>
+</div>
+</header>
+
+<section style="position: relative; overflow: hidden; background: #1A1A1A; color: #ffffff">
+<img class="topo-foto" src="loja-fundo.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 30% 40%">
+<div class="topo-veu" style="position: absolute; inset: 0; background: rgba(20, 16, 16, 0.66)"></div>
+<div class="topo-caixa" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0">
+<h1 style="margin: 0; font-family: Gabarito, sans-serif; font-weight: 700; font-size: clamp(36px, 4.6vw, 58px); line-height: 1.05; text-wrap: balance">Máquinas de costura: vendemos, reparamos e vamos ao local</h1>
+<p style="margin: 20px 0 0; font-size: 20px; max-width: 30em">Máquinas industriais e domésticas, peças, acessórios e linhas. Estamos em Brito, Guimarães.</p>
+<ul style="margin: 28px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; font-size: 19px; font-weight: 600; line-height: 1.3">
+<li style="display: flex; gap: 12px; align-items: center"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true" style="flex: none"><circle cx="13" cy="13" r="13" fill="#C4161C"></circle><path d="M7.5 13.5l3.7 3.7 7.3-7.6" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Deslocação gratuita no distrito de Braga</span></li>
+<li style="display: flex; gap: 12px; align-items: center"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true" style="flex: none"><circle cx="13" cy="13" r="13" fill="#C4161C"></circle><path d="M7.5 13.5l3.7 3.7 7.3-7.6" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Mais de 30 anos de experiência</span></li>
+</ul>
+</div>
+
+<div id="pedido" style="flex: 1 1 380px; max-width: 480px; min-width: 0; box-sizing: border-box; background: #ffffff; color: #1A1A1A; border-radius: 20px; padding: clamp(20px, 3vw, 32px)">
+
+<h2 style="margin: 0 0 16px; font-family: Gabarito, sans-serif; font-weight: 700; font-size: 28px; line-height: 1.15">Como podemos ajudar?</h2>
+<form id="form" novalidate style="display: flex; flex-direction: column; gap: 16px">
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none">
+<div role="group" aria-label="Tipo de pedido" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<button type="button" class="tipo" data-tipo="orcamento" aria-pressed="true" style="min-height: 52px; padding: 6px 4px; border: 2px solid #C4161C; border-radius: 10px; font-size: 16px; font-weight: 600; line-height: 1.2; cursor: pointer">Orçamento</button>
+<button type="button" class="tipo" data-tipo="assistencia" aria-pressed="false" style="min-height: 52px; padding: 6px 4px; border: 2px solid #C4161C; border-radius: 10px; font-size: 16px; font-weight: 600; line-height: 1.2; cursor: pointer">Assistência</button>
+<button type="button" class="tipo" data-tipo="ligar" aria-pressed="false" style="min-height: 52px; padding: 6px 4px; border: 2px solid #C4161C; border-radius: 10px; font-size: 16px; font-weight: 600; line-height: 1.2; cursor: pointer">Liguem-me</button>
+</div>
+<fieldset data-so="orcamento">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="maquina" style="font-weight: 600">O que procura?</label>
+<select id="maquina" name="maquina" style="width: 100%; min-height: 48px; padding: 0 12px; font-size: 16px; color: #1A1A1A; background: #ffffff; border: 1.5px solid #7A7F87; border-radius: 10px">
+<option value="Ainda não sei">Ainda não sei</option>
+<option value="Ponto corrido">Ponto corrido</option>
+<option value="Corte e cose">Corte e cose</option>
+<option value="Recobrimento">Recobrimento</option>
+<option value="Casear, mosquear e pregar botão">Casear, mosquear e pregar botão</option>
+<option value="Máquina doméstica">Máquina doméstica</option>
+<option value="Máquina usada">Máquina usada</option>
+<option value="Linhas">Linhas</option>
+<option value="Acessórios">Acessórios</option>
+</select>
+</div>
+</fieldset>
+<fieldset data-so="assistencia" hidden disabled>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="marca" style="font-weight: 600">Marca e modelo</label><input id="marca" name="marca" type="text" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 12px; font-size: 16px; border: 1.5px solid #7A7F87; border-radius: 10px"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="local" style="font-weight: 600">Localidade</label><input id="local" name="local" type="text" autocomplete="address-level2" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 12px; font-size: 16px; border: 1.5px solid #7A7F87; border-radius: 10px"></div>
+</div>
+</fieldset>
+<fieldset data-so="ligar" hidden disabled>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="hora" style="font-weight: 600">Quando prefere que liguemos?</label>
+<select id="hora" name="hora" style="width: 100%; min-height: 48px; padding: 0 12px; font-size: 16px; color: #1A1A1A; background: #ffffff; border: 1.5px solid #7A7F87; border-radius: 10px">
+<option>A qualquer hora</option>
+<option>De manhã</option>
+<option>À tarde</option>
+</select>
+</div>
+</fieldset>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="nome" style="font-weight: 600">Nome</label>
+<input id="nome" name="nome" type="text" autocomplete="name" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 12px; font-size: 16px; border: 1.5px solid #7A7F87; border-radius: 10px">
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="telefone" style="font-weight: 600">Telefone</label>
+<input id="telefone" name="telefone" type="tel" autocomplete="tel" inputmode="tel" style="width: 100%; box-sizing: border-box; min-height: 48px; padding: 0 12px; font-size: 16px; border: 1.5px solid #7A7F87; border-radius: 10px">
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="mensagem" style="font-weight: 600" id="rotulo-mensagem">Mensagem (opcional)</label>
+<textarea id="mensagem" name="mensagem" rows="2" style="width: 100%; box-sizing: border-box; padding: 10px 12px; font-size: 16px; border: 1.5px solid #7A7F87; border-radius: 10px; resize: vertical"></textarea>
+</div>
+
+<p role="alert" id="erro" hidden style="margin: 0; padding: 10px 12px; border-radius: 10px; background: #FDE3E8; color: #8A1230; font-weight: 500"></p>
+
+<button type="submit" id="enviar" style="min-height: 56px; border: 0; border-radius: 28px; background: #C4161C; color: #ffffff; font-size: 18px; font-weight: 600; cursor: pointer">Pedir orçamento</button>
+<p style="margin: 0; font-size: 14px; line-height: 1.45; color: #55595F"><strong style="font-weight: 600; color: #1A1A1A">Respondemos em 24 horas úteis.</strong> Usamos os seus dados apenas para responder a este pedido. <a href="privacidade.html">Política de privacidade</a></p>
+</form>
+
+</div>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 88px 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 72px; align-items: flex-end">
+<h2 style="flex: 1 1 420px; margin: 0; font-family: Gabarito, sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.08; text-wrap: balance">Máquinas para cada fase da confeção</h2>
+<p style="flex: 1 1 380px; margin: 0; max-width: 34em">Diga-nos o que vai precisar de coser. Indicamos-lhe o modelo mais adequado e o seu preço.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(max(140px, 21%), 1fr)); gap: 36px 20px; margin-top: 44px">
+<div style="display: flex; flex-direction: column; align-items: flex-start">
+<img src="ponto-corrido.webp" alt="Máquina de costura: ponto corrido" style="display: block; width: 100%; box-sizing: border-box; aspect-ratio: 4 / 3; object-fit: contain; padding: 7%; background: #FCF1F0; border-radius: 16px">
+<h3 style="margin: 12px 0 0; font-family: Gabarito, sans-serif; font-weight: 600; font-size: 22px; line-height: 1.2">Ponto corrido</h3>
+<p style="margin: 4px 0 14px; color: #44484E; line-height: 1.4">Para costura reta, com uma ou duas agulhas.</p>
+<a href="#pedido" data-tipo="orcamento" data-maquina="Ponto corrido" aria-label="Pedir orçamento: Ponto corrido" style="display: inline-flex; align-items: center; min-height: 44px; margin-top: auto; padding: 0 12px; border: 2px solid #C4161C; border-radius: 22px; font-size: 16px; font-weight: 600; text-decoration: none; white-space: nowrap">Pedir orçamento</a>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-start">
+<img src="corte-e-cose.webp" alt="Máquina de costura: corte e cose" style="display: block; width: 100%; box-sizing: border-box; aspect-ratio: 4 / 3; object-fit: contain; padding: 7%; background: #FCF1F0; border-radius: 16px">
+<h3 style="margin: 12px 0 0; font-family: Gabarito, sans-serif; font-weight: 600; font-size: 22px; line-height: 1.2">Corte e cose</h3>
+<p style="margin: 4px 0 14px; color: #44484E; line-height: 1.4">Para unir ombros e mangas e fechar peças.</p>
+<a href="#pedido" data-tipo="orcamento" data-maquina="Corte e cose" aria-label="Pedir orçamento: Corte e cose" style="display: inline-flex; align-items: center; min-height: 44px; margin-top: auto; padding: 0 12px; border: 2px solid #C4161C; border-radius: 22px; font-size: 16px; font-weight: 600; text-decoration: none; white-space: nowrap">Pedir orçamento</a>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-start">
+<img src="recobrimento.webp" alt="Máquina de costura: recobrimento" style="display: block; width: 100%; box-sizing: border-box; aspect-ratio: 4 / 3; object-fit: contain; padding: 7%; background: #FCF1F0; border-radius: 16px">
+<h3 style="margin: 12px 0 0; font-family: Gabarito, sans-serif; font-weight: 600; font-size: 22px; line-height: 1.2">Recobrimento</h3>
+<p style="margin: 4px 0 14px; color: #44484E; line-height: 1.4">Para bainhas e acabamentos em malha.</p>
+<a href="#pedido" data-tipo="orcamento" data-maquina="Recobrimento" aria-label="Pedir orçamento: Recobrimento" style="display: inline-flex; align-items: center; min-height: 44px; margin-top: auto; padding: 0 12px; border: 2px solid #C4161C; border-radius: 22px; font-size: 16px; font-weight: 600; text-decoration: none; white-space: nowrap">Pedir orçamento</a>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-start">
+<img src="mosquear.webp" alt="Máquina de costura: casear, mosquear e pregar botão" style="display: block; width: 100%; box-sizing: border-box; aspect-ratio: 4 / 3; object-fit: contain; padding: 7%; background: #FCF1F0; border-radius: 16px">
+<h3 style="margin: 12px 0 0; font-family: Gabarito, sans-serif; font-weight: 600; font-size: 22px; line-height: 1.2">Casear, mosquear e pregar botão</h3>
+<p style="margin: 4px 0 14px; color: #44484E; line-height: 1.4">Para casas, reforços e botões.</p>
+<a href="#pedido" data-tipo="orcamento" data-maquina="Casear, mosquear e pregar botão" aria-label="Pedir orçamento: Casear, mosquear e pregar botão" style="display: inline-flex; align-items: center; min-height: 44px; margin-top: auto; padding: 0 12px; border: 2px solid #C4161C; border-radius: 22px; font-size: 16px; font-weight: 600; text-decoration: none; white-space: nowrap">Pedir orçamento</a>
+</div>
+
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: center; margin-top: 56px">
+<h3 style="margin: 0; font-family: Gabarito, sans-serif; font-weight: 600; font-size: 22px; line-height: 1.2">Marcas com que trabalhamos</h3>
+<div class="marcas" style="display: flex; flex-wrap: wrap; gap: 24px 56px; align-items: center">
+<img src="logo-jack.png" alt="Jack" style="display: block; height: 30px; width: auto">
+<img src="logo-dison.png" alt="Dison" style="display: block; height: 48px; width: auto">
+<img src="logo-elna.png" alt="Elna" style="display: block; height: 48px; width: auto">
+</div>
+</div>
+</section>
+
+<section style="background: #F5F5F6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: center">
+<div style="flex: 1 1 420px; min-width: 0">
+<h2 style="margin: 0; font-family: Gabarito, sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.08; text-wrap: balance">Máquina avariada? Vamos ao local</h2>
+<p style="margin: 18px 0 0">Temos mais de 30 anos de experiência no setor. Reparamos qualquer tipo de máquina de costura.</p>
+<p style="margin: 14px 0 0">Fale connosco se a sua máquina:</p>
+<ul style="margin: 10px 0 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px">
+<li>parte a linha ou salta pontos</li>
+<li>prende o tecido</li>
+<li>faz mais barulho do que o normal</li>
+<li>não liga ou não responde ao pedal</li>
+</ul>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px">
+<a href="#pedido" data-tipo="assistencia" style="display: inline-flex; align-items: center; min-height: 52px; box-sizing: border-box; padding: 0 26px; border: 2px solid #C4161C; border-radius: 26px; background: #C4161C; color: #ffffff; font-weight: 600; text-decoration: none">Pedir assistência</a>
+<a href="tel:+351917598545" style="display: inline-flex; align-items: center; min-height: 52px; box-sizing: border-box; padding: 0 26px; border: 2px solid #C4161C; border-radius: 26px; background: #ffffff; color: #C4161C; font-weight: 600; text-decoration: none">Ligar 917 598 545</a>
+</div>
+<p style="margin: 10px 0 0; font-size: 14px; color: #55595F">Chamada para a rede móvel nacional</p>
+</div>
+<div style="flex: 1 1 420px; min-width: 0">
+<img src="tecnico.jpg" alt="Técnico da Maquimaaf a trabalhar na oficina" style="display: block; width: 100%; aspect-ratio: 6 / 5; object-fit: cover; border-radius: 16px">
+</div>
+</div>
+<div style="margin-top: 64px">
+<h3 style="margin: 0 0 20px; font-family: Gabarito, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2">Como pedir assistência</h3>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 24px 40px">
+<li style="display: flex; gap: 18px"><span style="flex: none; width: 44px; height: 44px; border-radius: 22px; background: #C4161C; color: #ffffff; display: flex; align-items: center; justify-content: center; font-family: Gabarito, sans-serif; font-weight: 700; font-size: 20px">1</span><div><strong style="font-weight: 600">Conte-nos o problema</strong><br>Diga-nos a marca, o modelo e onde está a máquina.</div></li>
+<li style="display: flex; gap: 18px"><span style="flex: none; width: 44px; height: 44px; border-radius: 22px; background: #C4161C; color: #ffffff; display: flex; align-items: center; justify-content: center; font-family: Gabarito, sans-serif; font-weight: 700; font-size: 20px">2</span><div><strong style="font-weight: 600">Combinamos a assistência</strong><br>Vamos ao local. No distrito de Braga, não paga a deslocação.</div></li>
+<li style="display: flex; gap: 18px"><span style="flex: none; width: 44px; height: 44px; border-radius: 22px; background: #C4161C; color: #ffffff; display: flex; align-items: center; justify-content: center; font-family: Gabarito, sans-serif; font-weight: 700; font-size: 20px">3</span><div><strong style="font-weight: 600">Receba o orçamento</strong><br>Dizemos-lhe o que a máquina precisa e quanto custa.</div></li>
+</ol>
+<ul style="margin: 40px 0 0; padding: 26px 28px; border-radius: 16px; background: #C4161C; color: #ffffff; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px 32px; align-items: center; text-align: center; font-family: Gabarito, sans-serif; font-weight: 600; font-size: 22px; line-height: 1.25; text-wrap: balance">
+<li>Deslocação gratuita no distrito de Braga</li>
+<li>Resposta em 24 horas úteis</li>
+<li>Preço reduzido</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section style="background: #ffffff">
+<div style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; gap: 36px 64px; align-items: center">
+<div style="flex: 1 1 320px; min-width: 0">
+<h2 style="margin: 0; font-family: Gabarito, sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.08; text-wrap: balance">Encontre a cor de linha que procura</h2>
+<p style="margin: 18px 0 0">Temos linhas de poliéster, algodão, texturizadas e para etiquetas, em branco, preto, cru e muitas outras cores. São de fabrico português.</p>
+<a href="#pedido" data-tipo="orcamento" data-maquina="Linhas" style="display: inline-flex; align-items: center; min-height: 52px; margin-top: 28px; padding: 0 26px; border-radius: 26px; background: #C4161C; color: #ffffff; font-weight: 600; text-decoration: none">Pedir orçamento de linhas</a>
+</div>
+<div style="flex: 1.7 1 480px; min-width: 0">
+<img src="linhas.jpg" alt="Parede da loja Maquimaaf com centenas de cones de linha de várias cores" style="display: block; width: 100%; aspect-ratio: 29 / 20; object-fit: cover; border-radius: 16px">
+</div>
+</div>
+</section>
+
+<section style="background: #F5F5F6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: row-reverse; flex-wrap: wrap; gap: 36px 64px; align-items: center">
+<div style="flex: 1 1 320px; min-width: 0">
+<h2 style="margin: 0; font-family: Gabarito, sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.08; text-wrap: balance">Peças e acessórios para a sua máquina</h2>
+<p style="margin: 18px 0 0">Na Maquimaaf temos uma oferta variada de acessórios para máquinas de costura. Seja qual for a sua máquina, nós podemos ajudar.</p>
+<a href="#pedido" data-tipo="orcamento" data-maquina="Acessórios" style="display: inline-flex; align-items: center; min-height: 52px; margin-top: 28px; padding: 0 26px; border-radius: 26px; background: #C4161C; color: #ffffff; font-weight: 600; text-decoration: none">Fale connosco</a>
+</div>
+<div style="flex: 1.7 1 480px; min-width: 0">
+<div id="acessorios" class="carrossel" role="group" aria-label="Peças e acessórios" tabindex="0" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(max(140px, 21%), 1fr)); gap: 20px">
+<div>
+<img src="agulhas.webp" alt="" style="display: block; width: 100%; box-sizing: border-box; aspect-ratio: 4 / 3; object-fit: contain; padding: 7%; background: #ffffff; border-radius: 16px">
+<h3 style="margin: 12px 0 0; font-family: Gabarito, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.2">Agulhas</h3>
+</div>
+<div>
+<img src="calcadores.webp" alt="" style="display: block; width: 100%; box-sizing: border-box; aspect-ratio: 4 / 3; object-fit: contain; padding: 7%; background: #ffffff; border-radius: 16px">
+<h3 style="margin: 12px 0 0; font-family: Gabarito, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.2">Calcadores</h3>
+</div>
+<div>
+<img src="canelas.webp" alt="" style="display: block; width: 100%; box-sizing: border-box; aspect-ratio: 4 / 3; object-fit: contain; padding: 7%; background: #ffffff; border-radius: 16px">
+<h3 style="margin: 12px 0 0; font-family: Gabarito, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.2">Canelas</h3>
+</div>
+<div>
+<img src="chapas.webp" alt="" style="display: block; width: 100%; box-sizing: border-box; aspect-ratio: 4 / 3; object-fit: contain; padding: 7%; background: #ffffff; border-radius: 16px">
+<h3 style="margin: 12px 0 0; font-family: Gabarito, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.2">Chapas para agulhas</h3>
+</div>
+<div>
+<img src="oleo.webp" alt="" style="display: block; width: 100%; box-sizing: border-box; aspect-ratio: 4 / 3; object-fit: contain; padding: 7%; background: #ffffff; border-radius: 16px">
+<h3 style="margin: 12px 0 0; font-family: Gabarito, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.2">Óleo</h3>
+</div>
+<div>
+<img src="tesouras.webp" alt="" style="display: block; width: 100%; box-sizing: border-box; aspect-ratio: 4 / 3; object-fit: contain; padding: 7%; background: #ffffff; border-radius: 16px">
+<h3 style="margin: 12px 0 0; font-family: Gabarito, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.2">Tesouras</h3>
+</div>
+<div>
+<img src="lampadas.webp" alt="" style="display: block; width: 100%; box-sizing: border-box; aspect-ratio: 4 / 3; object-fit: contain; padding: 7%; background: #ffffff; border-radius: 16px">
+<h3 style="margin: 12px 0 0; font-family: Gabarito, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.2">Lâmpadas LED</h3>
+</div>
+<div>
+<img src="parafusos.webp" alt="" style="display: block; width: 100%; box-sizing: border-box; aspect-ratio: 4 / 3; object-fit: contain; padding: 7%; background: #ffffff; border-radius: 16px">
+<h3 style="margin: 12px 0 0; font-family: Gabarito, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.2">Parafusos</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background: #FCF1F0; color: #1A1A1A; margin-top: -1px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 40px 72px; align-items: center">
+<div style="flex: 1 1 420px; min-width: 0">
+<img src="loja.jpg" alt="Frente da loja Maquimaaf, em Brito, Guimarães" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 16px">
+</div>
+<div style="flex: 1 1 420px; min-width: 0">
+<h2 style="margin: 0; font-family: Gabarito, sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.08">Visite-nos ou ligue</h2>
+<p style="margin: 18px 0 0; font-size: 19px">Praceta de Camões, Loja 2A<br>4805-019 Brito, Guimarães<br><a href="mailto:maquimaaf@gmail.com">maquimaaf@gmail.com</a><br>Segunda a sexta: 9h às 12h30 e 14h às 19h<br>Sábado: 10h às 12h30</p>
+<p style="margin: 14px 0 0"><a href="https://www.google.com/maps/search/?api=1&amp;query=Maquimaaf%20Brito%20Guimar%C3%A3es">Ver no mapa</a></p>
+<a href="tel:+351253572026" style="display: inline-flex; align-items: center; min-height: 56px; margin-top: 26px; padding: 0 28px; border-radius: 28px; background: #C4161C; color: #ffffff; font-size: 18px; font-weight: 600; text-decoration: none">Ligar 253 572 026</a>
+<p style="margin: 10px 0 0; font-size: 14px">Chamada para a rede fixa nacional</p>
+<p style="margin: 14px 0 0">Telemóvel: <a href="tel:+351917598545">917 598 545</a><br><span style="font-size: 14px">Chamada para a rede móvel nacional</span></p>
+</div>
+</div>
+</section>
+
+<footer style="background: #ffffff; color: #55595F; font-size: 15px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between">
+<span>Maquimaaf</span>
+<span style="display: flex; flex-wrap: wrap; gap: 8px 28px"><a href="https://www.facebook.com/maquimaaf">Facebook</a><a href="privacidade.html">Política de privacidade</a><a href="https://www.livroreclamacoes.pt">Livro de Reclamações</a></span>
+</div>
+</footer>
+</div>
+<script src="formulario.js"></script>
+</body>
+</html>
